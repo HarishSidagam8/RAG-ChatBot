@@ -1,0 +1,26 @@
+# ── Core framework ───────────────────────────
+streamlit>=1.35.0
+
+# ── LangChain ecosystem ──────────────────────
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-groq>=0.1.6
+langchain-huggingface>=0.0.3
+
+# ── Vector store / Astra DB ──────────────────
+cassio>=0.1.7
+
+# ── Embeddings (free, local, PyTorch) ────────
+sentence-transformers>=2.7.0
+torch>=2.0.0
+
+# ── PDF processing ───────────────────────────
+pypdf>=4.2.0
+
+# ── Environment variables ────────────────────
+python-dotenv>=1.0.1
+
+# ── Groq SDK ─────────────────────────────────
+groq>=0.9.0
